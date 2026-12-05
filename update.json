@@ -1,0 +1,16 @@
+{
+  "tv": {
+    "versionCode": 419,
+    "versionName": "41.9",
+    "apk": "saniotv_tv_v41.9.apk",
+    "notes": "What is new in this version.",
+    "force": false
+  },
+  "mobile": {
+    "versionCode": 419,
+    "versionName": "41.9",
+    "apk": "saniotv_mobile_v41.9.apk",
+    "notes": "What is new in this version.",
+    "force": false
+  }
+}

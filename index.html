@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SANIO 4K TV – Downloads</title>
+<style>
+  body { margin: 0; font-family: system-ui, Segoe UI, Roboto, sans-serif; background: #0d0f14; color: #e8eaf0; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  h1 span { color: #1de9b6; }
+  .muted { color: #8a90a0; font-size: 14px; line-height: 1.5; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 22px 0; }
+  .card { background: #171a22; border: 1px solid #262a36; border-radius: 16px; padding: 16px; }
+  .card .n { font-size: 32px; font-weight: 800; color: #1de9b6; font-variant-numeric: tabular-nums; }
+  .card .l { color: #8a90a0; font-size: 13px; margin-top: 4px; }
+  h2 { font-size: 17px; margin: 28px 0 10px; }
+  table { width: 100%; border-collapse: collapse; background: #171a22; border-radius: 16px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #262a36; font-size: 14px; }
+  th { color: #8a90a0; font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bar { height: 8px; background: #1de9b6; border-radius: 4px; min-width: 2px; }
+  .err { color: #ff6b6b; }
+  a { color: #1de9b6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SANIO <span>4K TV</span> downloads</h1>
+  <div class="muted" id="sub">Loading from GitHub…</div>
+
+  <div class="cards">
+    <div class="card"><div class="n" id="total">–</div><div class="l">All downloads (every version)</div></div>
+    <div class="card"><div class="n" id="latest">–</div><div class="l" id="latestLabel">Newest version</div></div>
+    <div class="card"><div class="n" id="tv">–</div><div class="l">📺 TV app downloads</div></div>
+    <div class="card"><div class="n" id="mobile">–</div><div class="l">📱 Phone &amp; tablet downloads</div></div>
+  </div>
+
+  <h2>Per version</h2>
+  <table>
+    <thead><tr><th>Version</th><th>Date</th><th class="num">📺 TV</th><th class="num">📱 Phone</th><th class="num">Total</th><th style="width:30%"></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p class="muted">
+    Every app that updates itself downloads the new version once, so the number for the newest
+    version is close to the number of people who use the app now (it keeps growing for a few days
+    after you publish). Numbers come straight from GitHub and are updated live.
+  </p>
+</div>
+<script>
+// works out your user name and repository from this page's address (user.github.io/repo)
+const user = location.hostname.split('.')[0];
+const repo = location.pathname.split('/').filter(Boolean)[0] || 'saniotv-updates';
+const fmt = n => n.toLocaleString();
+
+fetch(`https://api.github.com/repos/${user}/${repo}/releases?per_page=100`)
+  .then(r => { if (!r.ok) throw new Error('GitHub answered ' + r.status); return r.json(); })
+  .then(releases => {
+    let total = 0, tv = 0, mobile = 0;
+    const rows = releases.map(rel => {
+      let rTv = 0, rMob = 0;
+      for (const a of rel.assets || []) {
+        if (!a.name.endsWith('.apk')) continue;
+        if (a.name.includes('mobile')) rMob += a.download_count; else rTv += a.download_count;
+      }
+      total += rTv + rMob; tv += rTv; mobile += rMob;
+      return { name: rel.tag_name, date: (rel.published_at || '').slice(0, 10), tv: rTv, mob: rMob };
+    });
+    const max = Math.max(1, ...rows.map(r => r.tv + r.mob));
+    document.getElementById('rows').innerHTML = rows.map(r => `
+      <tr><td>${r.name}</td><td>${r.date}</td><td class="num">${fmt(r.tv)}</td><td class="num">${fmt(r.mob)}</td>
+      <td class="num"><b>${fmt(r.tv + r.mob)}</b></td>
+      <td><div class="bar" style="width:${Math.round((r.tv + r.mob) / max * 100)}%"></div></td></tr>`).join('')
+      || '<tr><td colspan="6" class="muted">No releases yet</td></tr>';
+    document.getElementById('total').textContent = fmt(total);
+    document.getElementById('tv').textContent = fmt(tv);
+    document.getElementById('mobile').textContent = fmt(mobile);
+    if (rows[0]) {
+      document.getElementById('latest').textContent = fmt(rows[0].tv + rows[0].mob);
+      document.getElementById('latestLabel').textContent = 'Downloads of the newest version (' + rows[0].name + ')';
+    }
+    document.getElementById('sub').textContent = 'github.com/' + user + '/' + repo + ' · ' + new Date().toLocaleString();
+  })
+  .catch(e => {
+    document.getElementById('sub').innerHTML = '<span class="err">Could not read GitHub: ' + e.message + '</span>';
+  });
+</script>
+</body>
+</html>
