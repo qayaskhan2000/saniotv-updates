@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionCode": 419,
-    "versionName": "41.9",
-    "apk": "saniotv_tv_v41.9.apk",
-    "notes": "What is new in this version.",
+    "versionCode": 421,
+    "versionName": "42.1",
+    "apk": "saniotv_tv_v42.1.apk",
+    "notes": "New Accounts page with TorBox, Real-Debrid, AllDebrid, Premiumize and Debrid-Link. Simpler Config list. Remote returns to the right place after playing.",
     "force": false
   },
   "mobile": {
-    "versionCode": 419,
-    "versionName": "41.9",
-    "apk": "saniotv_mobile_v41.9.apk",
-    "notes": "What is new in this version.",
+    "versionCode": 421,
+    "versionName": "42.1",
+    "apk": "saniotv_mobile_v42.1.apk",
+    "notes": "New Accounts page with TorBox, Real-Debrid, AllDebrid, Premiumize and Debrid-Link. Simpler Config list. Remote returns to the right place after playing.",
     "force": false
   }
 }
