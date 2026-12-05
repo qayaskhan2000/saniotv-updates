@@ -3,87 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SANIO 4K TV – Downloads</title>
+<title>SANIO 4K TV – Download the app for Android TV and phones</title>
+<meta name="description" content="Download SANIO 4K TV (APK) for Android TV, Google TV and Android phones. One app for Stremio addons, Pakistani and Turkish dramas, YouTube and live channels, made for the TV remote. Free, with automatic updates.">
+<meta name="keywords" content="SANIO 4K TV, SANIO TV, Sanio app, SANIO 4K TV APK, Android TV app, Stremio addons app, Pakistani dramas app, Turkish dramas app">
+<link rel="canonical" href="https://qayaskhan2000.github.io/saniotv-updates/">
+<link rel="icon" href="icon.webp" type="image/webp">
+<meta property="og:title" content="SANIO 4K TV – for Android TV and phones">
+<meta property="og:description" content="One app for Stremio addons, Pakistani and Turkish dramas, YouTube and live channels. Made for the TV remote.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qayaskhan2000.github.io/saniotv-updates/">
+<meta property="og:image" content="https://qayaskhan2000.github.io/saniotv-updates/icon.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SANIO 4K TV",
+  "operatingSystem": "Android, Android TV",
+  "applicationCategory": "MultimediaApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "downloadUrl": "https://qayaskhan2000.github.io/saniotv-updates/",
+  "description": "Media app for Android TV and phones: Stremio addons, Pakistani and Turkish dramas, YouTube and live channels, made for the TV remote."
+}
+</script>
 <style>
-  body { margin: 0; font-family: system-ui, Segoe UI, Roboto, sans-serif; background: #0d0f14; color: #e8eaf0; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
-  h1 { margin: 0 0 4px; font-size: 26px; }
-  h1 span { color: #1de9b6; }
-  .muted { color: #8a90a0; font-size: 14px; line-height: 1.5; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 22px 0; }
-  .card { background: #171a22; border: 1px solid #262a36; border-radius: 16px; padding: 16px; }
-  .card .n { font-size: 32px; font-weight: 800; color: #1de9b6; font-variant-numeric: tabular-nums; }
-  .card .l { color: #8a90a0; font-size: 13px; margin-top: 4px; }
-  h2 { font-size: 17px; margin: 28px 0 10px; }
-  table { width: 100%; border-collapse: collapse; background: #171a22; border-radius: 16px; overflow: hidden; }
-  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #262a36; font-size: 14px; }
-  th { color: #8a90a0; font-weight: 600; }
-  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
-  .bar { height: 8px; background: #1de9b6; border-radius: 4px; min-width: 2px; }
-  .err { color: #ff6b6b; }
-  a { color: #1de9b6; }
+  :root { --bg: #0b0d12; --card: #151821; --line: #252a37; --text: #eef0f5; --muted: #8d94a6; --accent: #1de9b6; --accent-ink: #00261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 64px 0 40px; text-align: center; background: radial-gradient(ellipse at top, rgba(29,233,182,0.16), transparent 65%); }
+  .logo { width: 104px; height: 104px; border-radius: 26px; box-shadow: 0 10px 40px rgba(29,233,182,0.25); }
+  h1 { font-size: clamp(32px, 6vw, 52px); margin: 18px 0 6px; letter-spacing: 1px; }
+  h1 span { color: var(--accent); }
+  .tag { color: var(--muted); font-size: 18px; max-width: 620px; margin: 0 auto; }
+  .version { display: inline-block; margin-top: 16px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 14px; }
+  .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 28px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 16px; font-weight: 700; font-size: 17px; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.secondary { background: var(--card); color: var(--text); border: 1px solid var(--line); }
+  .btn small { display: block; font-weight: 500; font-size: 12px; opacity: 0.75; }
+  .btn.off { opacity: 0.45; pointer-events: none; }
+  section { padding: 44px 0; }
+  h2 { font-size: 26px; margin: 0 0 20px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+  .card .ic { font-size: 28px; }
+  .card h3 { margin: 8px 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  ol { padding-left: 20px; margin: 0; }
+  ol li { margin: 6px 0; color: var(--muted); }
+  ol li b { color: var(--text); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 720px) { .two { grid-template-columns: 1fr; } }
+  footer { padding: 30px 0 50px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>SANIO <span>4K TV</span> downloads</h1>
-  <div class="muted" id="sub">Loading from GitHub…</div>
-
-  <div class="cards">
-    <div class="card"><div class="n" id="total">–</div><div class="l">All downloads (every version)</div></div>
-    <div class="card"><div class="n" id="latest">–</div><div class="l" id="latestLabel">Newest version</div></div>
-    <div class="card"><div class="n" id="tv">–</div><div class="l">📺 TV app downloads</div></div>
-    <div class="card"><div class="n" id="mobile">–</div><div class="l">📱 Phone &amp; tablet downloads</div></div>
+<header>
+  <div class="wrap">
+    <img class="logo" src="icon.webp" alt="SANIO 4K TV app icon" width="104" height="104">
+    <h1>SANIO <span>4K TV</span></h1>
+    <p class="tag">One app for your Android TV and phone: Stremio addons, Pakistani and Turkish dramas, YouTube and live channels, built for the TV remote.</p>
+    <div class="version" id="version">Checking the newest version…</div>
+    <div class="buttons">
+      <a class="btn primary off" id="dl-tv" href="#">📺 <span>Download for TV<small>Android TV · Google TV · TV box</small></span></a>
+      <a class="btn secondary off" id="dl-mobile" href="#">📱 <span>Download for phone<small>Android phone · tablet</small></span></a>
+    </div>
   </div>
+</header>
 
-  <h2>Per version</h2>
-  <table>
-    <thead><tr><th>Version</th><th>Date</th><th class="num">📺 TV</th><th class="num">📱 Phone</th><th class="num">Total</th><th style="width:30%"></th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
+<section>
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid">
+      <div class="card"><div class="ic">🧩</div><h3>Stremio addons</h3><p>Add the addons you use and see all their catalogs on one Home screen.</p></div>
+      <div class="card"><div class="ic">🎭</div><h3>Pakistani &amp; Turkish dramas</h3><p>Browse the latest episodes from popular drama channels in one place.</p></div>
+      <div class="card"><div class="ic">▶️</div><h3>YouTube</h3><p>Search and watch YouTube in the app's own player.</p></div>
+      <div class="card"><div class="ic">🎮</div><h3>Made for the remote</h3><p>Everything works with the arrows, OK and Back, and with touch on phones.</p></div>
+      <div class="card"><div class="ic">⚡</div><h3>One-click play</h3><p>Picks a good source for you and remembers what worked.</p></div>
+      <div class="card"><div class="ic">🔑</div><h3>Debrid accounts</h3><p>Connect TorBox, Real-Debrid, AllDebrid, Premiumize or Debrid-Link for fast playback.</p></div>
+      <div class="card"><div class="ic">⬆️</div><h3>Updates by itself</h3><p>When a new version is out, the app downloads it and asks you to install.</p></div>
+    </div>
+  </div>
+</section>
 
-  <p class="muted">
-    Every app that updates itself downloads the new version once, so the number for the newest
-    version is close to the number of people who use the app now (it keeps growing for a few days
-    after you publish). Numbers come straight from GitHub and are updated live.
-  </p>
-</div>
+<section>
+  <div class="wrap">
+    <h2>How to install</h2>
+    <div class="two">
+      <div class="card">
+        <h3>📺 On Android TV / Google TV</h3>
+        <ol>
+          <li>Install the free <b>Downloader</b> app from the Play Store on your TV.</li>
+          <li>Open it and type this page's address: <b>qayaskhan2000.github.io/saniotv-updates</b></li>
+          <li>Press <b>Download for TV</b>.</li>
+          <li>When Android asks, allow <b>Downloader</b> to install apps, then press <b>Install</b>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>📱 On a phone or tablet</h3>
+        <ol>
+          <li>Open this page in Chrome on the phone.</li>
+          <li>Press <b>Download for phone</b>.</li>
+          <li>Open the downloaded file and allow Chrome to install apps when asked.</li>
+          <li>Press <b>Install</b>.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    SANIO 4K TV · Developer: Dr. Nadeem<br>
+    SANIO 4K TV does not host any videos. It only shows what the addons and websites you choose make available.
+  </div>
+</footer>
+
 <script>
-// works out your user name and repository from this page's address (user.github.io/repo)
-const user = location.hostname.split('.')[0];
-const repo = location.pathname.split('/').filter(Boolean)[0] || 'saniotv-updates';
-const fmt = n => n.toLocaleString();
-
-fetch(`https://api.github.com/repos/${user}/${repo}/releases?per_page=100`)
-  .then(r => { if (!r.ok) throw new Error('GitHub answered ' + r.status); return r.json(); })
-  .then(releases => {
-    let total = 0, tv = 0, mobile = 0;
-    const rows = releases.map(rel => {
-      let rTv = 0, rMob = 0;
-      for (const a of rel.assets || []) {
-        if (!a.name.endsWith('.apk')) continue;
-        if (a.name.includes('mobile')) rMob += a.download_count; else rTv += a.download_count;
-      }
-      total += rTv + rMob; tv += rTv; mobile += rMob;
-      return { name: rel.tag_name, date: (rel.published_at || '').slice(0, 10), tv: rTv, mob: rMob };
-    });
-    const max = Math.max(1, ...rows.map(r => r.tv + r.mob));
-    document.getElementById('rows').innerHTML = rows.map(r => `
-      <tr><td>${r.name}</td><td>${r.date}</td><td class="num">${fmt(r.tv)}</td><td class="num">${fmt(r.mob)}</td>
-      <td class="num"><b>${fmt(r.tv + r.mob)}</b></td>
-      <td><div class="bar" style="width:${Math.round((r.tv + r.mob) / max * 100)}%"></div></td></tr>`).join('')
-      || '<tr><td colspan="6" class="muted">No releases yet</td></tr>';
-    document.getElementById('total').textContent = fmt(total);
-    document.getElementById('tv').textContent = fmt(tv);
-    document.getElementById('mobile').textContent = fmt(mobile);
-    if (rows[0]) {
-      document.getElementById('latest').textContent = fmt(rows[0].tv + rows[0].mob);
-      document.getElementById('latestLabel').textContent = 'Downloads of the newest version (' + rows[0].name + ')';
-    }
-    document.getElementById('sub').textContent = 'github.com/' + user + '/' + repo + ' · ' + new Date().toLocaleString();
+// finds the newest version on GitHub and points the buttons at its files
+const USER = 'qayaskhan2000', REPO = 'saniotv-updates';
+function setButton(id, url) {
+  const a = document.getElementById(id);
+  if (!url) return;
+  a.href = url;
+  a.classList.remove('off');
+}
+fetch(`https://api.github.com/repos/${USER}/${REPO}/releases/latest`)
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(rel => {
+    const apks = (rel.assets || []).filter(a => a.name.endsWith('.apk'));
+    const tv = apks.find(a => !a.name.includes('mobile'));
+    const mob = apks.find(a => a.name.includes('mobile'));
+    setButton('dl-tv', tv && tv.browser_download_url);
+    setButton('dl-mobile', mob && mob.browser_download_url);
+    document.getElementById('version').textContent =
+      'Version ' + rel.tag_name.replace(/^v/, '') + ' · ' + (rel.published_at || '').slice(0, 10);
   })
-  .catch(e => {
-    document.getElementById('sub').innerHTML = '<span class="err">Could not read GitHub: ' + e.message + '</span>';
+  .catch(() => {
+    // no release yet, or GitHub is busy: read update.json instead
+    fetch('update.json?t=' + Date.now()).then(r => r.json()).then(u => {
+      const v = u.tv && u.tv.versionName;
+      if (!v) return;
+      const base = `https://github.com/${USER}/${REPO}/releases/download/v${v}/`;
+      setButton('dl-tv', base + u.tv.apk);
+      if (u.mobile) setButton('dl-mobile', base + u.mobile.apk);
+      document.getElementById('version').textContent = 'Version ' + v;
+    }).catch(() => {
+      document.getElementById('version').textContent = 'Download coming soon';
+    });
   });
 </script>
 </body>
