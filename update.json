@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionCode": 424,
-    "versionName": "42.4",
-    "apk": "saniotv_tv_v42.4.apk",
-    "notes": "SOURCE now reopens on the addon you picked your link from. Smoother remote control in the link list and Settings. Back twice quickly leaves the player. Fake \"No streams found\" links are hidden. Fixed series showing an error instead of their name.",
+    "versionCode": 425,
+    "versionName": "42.5",
+    "apk": "saniotv_tv_v42.5.apk",
+    "notes": "New: Look & Feel → Screen size (Compact / Medium / Large) makes the whole app smaller or bigger. Config page: a clear ring shows which addon the cursor is on. Also: SOURCE reopens on the addon you picked from, smoother remote control, Back twice quickly leaves the player, fake \"No streams found\" links hidden.",
     "force": false
   },
   "mobile": {
-    "versionCode": 424,
-    "versionName": "42.4",
-    "apk": "saniotv_mobile_v42.4.apk",
-    "notes": "SOURCE now reopens on the addon you picked your link from. Fake \"No streams found\" links are hidden. Fixed series showing an error instead of their name.",
+    "versionCode": 425,
+    "versionName": "42.5",
+    "apk": "saniotv_mobile_v42.5.apk",
+    "notes": "New: Look & Feel → Screen size (Compact / Medium / Large) makes the whole app smaller or bigger. Also: SOURCE reopens on the addon you picked from, fake \"No streams found\" links hidden, series no longer show an error instead of their name.",
     "force": false
   }
 }
