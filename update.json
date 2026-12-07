@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionCode": 422,
-    "versionName": "42.2",
-    "apk": "saniotv_tv_v42.2.apk",
-    "notes": "Streams that cannot skip forward are avoided. The addon you choose is remembered for the next episodes. New ★ Favourite button in the stream list.",
+    "versionCode": 424,
+    "versionName": "42.4",
+    "apk": "saniotv_tv_v42.4.apk",
+    "notes": "SOURCE now reopens on the addon you picked your link from. Smoother remote control in the link list and Settings. Back twice quickly leaves the player. Fake \"No streams found\" links are hidden. Fixed series showing an error instead of their name.",
     "force": false
   },
   "mobile": {
-    "versionCode": 422,
-    "versionName": "42.2",
-    "apk": "saniotv_mobile_v42.2.apk",
-    "notes": "Streams that cannot skip forward are avoided. The addon you choose is remembered for the next episodes. New ★ Favourite button in the stream list.",
+    "versionCode": 424,
+    "versionName": "42.4",
+    "apk": "saniotv_mobile_v42.4.apk",
+    "notes": "SOURCE now reopens on the addon you picked your link from. Fake \"No streams found\" links are hidden. Fixed series showing an error instead of their name.",
     "force": false
   }
 }
