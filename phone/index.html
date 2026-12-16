@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SANIO 4K TV – downloading Phone</title>
+<style>body{background:#0b0b14;color:#fff;font-family:sans-serif;text-align:center;padding:12vh 20px}
+a{color:#00e5ff;font-size:22px}p{color:#9a9cb5}</style></head>
+<body><h1>SANIO 4K TV – Phone</h1><p id="msg">Starting the download of the newest version…</p>
+<p><a id="go" href="https://qayaskhan2000.github.io/saniotv-updates/">Download page</a></p>
+<script>
+// finds the newest release and starts the Phone file straight away
+fetch('https://api.github.com/repos/qayaskhan2000/saniotv-updates/releases/latest')
+  .then(r => r.json())
+  .then(rel => {
+    const a = (rel.assets || []).find(x => x.name.includes('_mobile_') && x.name.endsWith('.apk'));
+    if (!a) throw 0;
+    document.getElementById('go').href = a.browser_download_url;
+    document.getElementById('go').textContent = 'Press here if the download does not start';
+    document.getElementById('msg').textContent = 'Downloading ' + a.name + '…';
+    location.href = a.browser_download_url;
+  })
+  .catch(() => { document.getElementById('msg').textContent = 'Open the download page:'; });
+</script></body></html>
