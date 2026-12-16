@@ -55,11 +55,15 @@
   ol li b { color: var(--text); }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   @media (max-width: 720px) { .two { grid-template-columns: 1fr; } }
+  .topbar { text-align: left; padding: 14px 0 0; }
+  .topbar a { color: var(--muted); text-decoration: none; font-size: 14px; }
+  .topbar a:hover, .topbar a:focus { color: var(--text); }
   footer { padding: 30px 0 50px; text-align: center; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 </style>
 </head>
 <body>
 <header>
+  <div class="wrap topbar"><a href="https://qayaskhan2000.github.io/">‹ SANIO Developers · all apps</a></div>
   <div class="wrap">
     <img class="logo" src="icon.webp" alt="SANIO 4K TV app icon" width="104" height="104">
     <h1>SANIO <span>4K TV</span></h1>
@@ -95,8 +99,8 @@
         <h3>📺 On Android TV / Google TV</h3>
         <ol>
           <li>Install the free <b>Downloader</b> app from the Play Store on your TV.</li>
-          <li>Open it and type this page's address: <b>qayaskhan2000.github.io/saniotv-updates</b></li>
-          <li>Press <b>Download for TV</b>.</li>
+          <li>Open it and type: <b>qayaskhan2000.github.io/tv</b></li>
+          <li>The download starts by itself.</li>
           <li>When Android asks, allow <b>Downloader</b> to install apps, then press <b>Install</b>.</li>
         </ol>
       </div>
@@ -115,7 +119,7 @@
 
 <footer>
   <div class="wrap">
-    SANIO 4K TV · Developer: Dr. Nadeem<br>
+    SANIO 4K TV · by <a href="https://qayaskhan2000.github.io/">SANIO Developers</a> · Developer: Dr. Nadeem<br>
     SANIO 4K TV does not host any videos. It only shows what the addons and websites you choose make available.
   </div>
 </footer>
