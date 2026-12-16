@@ -1,16 +1,16 @@
 {
-  "tv": {
-    "versionCode": 426,
-    "versionName": "42.6",
-    "apk": "saniotv_tv_v42.6.apk",
-    "notes": "New: links of every addon are fully searched on the first click, so the addon and language of the last episode (for example Hindi) are found and kept for the next episode. The next episode is prepared 10 minutes before the end. NBOX Music: rows for your music, countries and styles that keep loading as you scroll.",
-    "force": false
-  },
-  "mobile": {
-    "versionCode": 426,
-    "versionName": "42.6",
-    "apk": "saniotv_mobile_v42.6.apk",
-    "notes": "New: links of every addon are fully searched on the first click, so the addon and language of the last episode (for example Hindi) are found and kept for the next episode. The next episode is prepared 10 minutes before the end. NBOX Music: rows for your music, countries and styles that keep loading as you scroll.",
-    "force": false
-  }
+    "tv":  {
+               "versionCode":  428,
+               "versionName":  "42.8",
+               "apk":  "saniotv_tv_v42.8.apk",
+               "notes":  "New: NBOX - every category (Live, News, Dramas, Sports, Islamic, Movies, Comedy, Kids, Regional and more) now shows tile rows like Music, each with an easy-to-reach All button. NBOX loads much faster, and rows you saw before appear instantly.",
+               "force":  false
+           },
+    "mobile":  {
+                   "versionCode":  428,
+                   "versionName":  "42.8",
+                   "apk":  "saniotv_mobile_v42.8.apk",
+                   "notes":  "New: NBOX - every category (Live, News, Dramas, Sports, Islamic, Movies, Comedy, Kids, Regional and more) now shows tile rows like Music, each with an easy-to-reach All button. NBOX loads much faster, and rows you saw before appear instantly.",
+                   "force":  false
+               }
 }
