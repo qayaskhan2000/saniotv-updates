@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionCode": 425,
-    "versionName": "42.5",
-    "apk": "saniotv_tv_v42.5.apk",
-    "notes": "New: Look & Feel → Screen size (Compact / Medium / Large) makes the whole app smaller or bigger. Config page: a clear ring shows which addon the cursor is on. Also: SOURCE reopens on the addon you picked from, smoother remote control, Back twice quickly leaves the player, fake \"No streams found\" links hidden.",
+    "versionCode": 426,
+    "versionName": "42.6",
+    "apk": "saniotv_tv_v42.6.apk",
+    "notes": "New: links of every addon are fully searched on the first click, so the addon and language of the last episode (for example Hindi) are found and kept for the next episode. The next episode is prepared 10 minutes before the end. NBOX Music: rows for your music, countries and styles that keep loading as you scroll.",
     "force": false
   },
   "mobile": {
-    "versionCode": 425,
-    "versionName": "42.5",
-    "apk": "saniotv_mobile_v42.5.apk",
-    "notes": "New: Look & Feel → Screen size (Compact / Medium / Large) makes the whole app smaller or bigger. Also: SOURCE reopens on the addon you picked from, fake \"No streams found\" links hidden, series no longer show an error instead of their name.",
+    "versionCode": 426,
+    "versionName": "42.6",
+    "apk": "saniotv_mobile_v42.6.apk",
+    "notes": "New: links of every addon are fully searched on the first click, so the addon and language of the last episode (for example Hindi) are found and kept for the next episode. The next episode is prepared 10 minutes before the end. NBOX Music: rows for your music, countries and styles that keep loading as you scroll.",
     "force": false
   }
 }
