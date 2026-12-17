@@ -1,16 +1,16 @@
 {
     "tv":  {
-               "versionCode":  430,
-               "versionName":  "43.0",
-               "apk":  "saniotv_tv_v43.0.apk",
-               "notes":  "Fix: NBOX videos (including Vlogs) that YouTube refuses to the SANIO player now open in the web player by themselves instead of showing an error. The app also tries once more first.",
+               "versionCode":  431,
+               "versionName":  "43.1",
+               "apk":  "saniotv_tv_v43.1.apk",
+               "notes":  "New in NBOX: Reviews (cars, phones, PCs, consoles, movies and more) and 19 new categories: Education, Software, AI, E-commerce, Online Earning, Trading, Business, Property, Health, Fashion, Gaming, Science, Motivation, Podcasts, Agriculture, DIY, Pets, Jobs, Poetry. Pick a country and watch its own creators.",
                "force":  false
            },
     "mobile":  {
-                   "versionCode":  430,
-                   "versionName":  "43.0",
-                   "apk":  "saniotv_mobile_v43.0.apk",
-                   "notes":  "Fix: NBOX videos (including Vlogs) that YouTube refuses to the SANIO player now open in the web player by themselves instead of showing an error. The app also tries once more first.",
+                   "versionCode":  431,
+                   "versionName":  "43.1",
+                   "apk":  "saniotv_mobile_v43.1.apk",
+                   "notes":  "New in NBOX: Reviews (cars, phones, PCs, consoles, movies and more) and 19 new categories: Education, Software, AI, E-commerce, Online Earning, Trading, Business, Property, Health, Fashion, Gaming, Science, Motivation, Podcasts, Agriculture, DIY, Pets, Jobs, Poetry. Pick a country and watch its own creators.",
                    "force":  false
                }
 }
