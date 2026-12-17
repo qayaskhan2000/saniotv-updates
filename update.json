@@ -1,16 +1,16 @@
 {
     "tv":  {
-               "versionCode":  429,
-               "versionName":  "42.9",
-               "apk":  "saniotv_tv_v42.9.apk",
-               "notes":  "New: NBOX - a Vlogs category in the side menu. Pick a country, then watch its latest vlogs, daily and family life, travel, village life, street food, city walks and foreigners' vlogs (Pakistan also has Northern areas, Bike tours and Pakistanis abroad).",
+               "versionCode":  430,
+               "versionName":  "43.0",
+               "apk":  "saniotv_tv_v43.0.apk",
+               "notes":  "Fix: NBOX videos (including Vlogs) that YouTube refuses to the SANIO player now open in the web player by themselves instead of showing an error. The app also tries once more first.",
                "force":  false
            },
     "mobile":  {
-                   "versionCode":  429,
-                   "versionName":  "42.9",
-                   "apk":  "saniotv_mobile_v42.9.apk",
-                   "notes":  "New: NBOX - a Vlogs category in the side menu. Pick a country, then watch its latest vlogs, daily and family life, travel, village life, street food, city walks and foreigners' vlogs (Pakistan also has Northern areas, Bike tours and Pakistanis abroad).",
+                   "versionCode":  430,
+                   "versionName":  "43.0",
+                   "apk":  "saniotv_mobile_v43.0.apk",
+                   "notes":  "Fix: NBOX videos (including Vlogs) that YouTube refuses to the SANIO player now open in the web player by themselves instead of showing an error. The app also tries once more first.",
                    "force":  false
                }
 }
