@@ -1,16 +1,16 @@
 {
     "tv":  {
-               "versionCode":  428,
-               "versionName":  "42.8",
-               "apk":  "saniotv_tv_v42.8.apk",
-               "notes":  "New: NBOX - every category (Live, News, Dramas, Sports, Islamic, Movies, Comedy, Kids, Regional and more) now shows tile rows like Music, each with an easy-to-reach All button. NBOX loads much faster, and rows you saw before appear instantly.",
+               "versionCode":  429,
+               "versionName":  "42.9",
+               "apk":  "saniotv_tv_v42.9.apk",
+               "notes":  "New: NBOX - a Vlogs category in the side menu. Pick a country, then watch its latest vlogs, daily and family life, travel, village life, street food, city walks and foreigners' vlogs (Pakistan also has Northern areas, Bike tours and Pakistanis abroad).",
                "force":  false
            },
     "mobile":  {
-                   "versionCode":  428,
-                   "versionName":  "42.8",
-                   "apk":  "saniotv_mobile_v42.8.apk",
-                   "notes":  "New: NBOX - every category (Live, News, Dramas, Sports, Islamic, Movies, Comedy, Kids, Regional and more) now shows tile rows like Music, each with an easy-to-reach All button. NBOX loads much faster, and rows you saw before appear instantly.",
+                   "versionCode":  429,
+                   "versionName":  "42.9",
+                   "apk":  "saniotv_mobile_v42.9.apk",
+                   "notes":  "New: NBOX - a Vlogs category in the side menu. Pick a country, then watch its latest vlogs, daily and family life, travel, village life, street food, city walks and foreigners' vlogs (Pakistan also has Northern areas, Bike tours and Pakistanis abroad).",
                    "force":  false
                }
 }
