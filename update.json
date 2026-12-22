@@ -1,16 +1,16 @@
 {
     "tv": {
-        "versionCode": 432,
-        "versionName": "43.2",
-        "apk": "saniotv_tv_v43.2.apk",
-        "notes": "Faster play: links load in the background as soon as you open a movie or series, so Play starts almost at once. The Source list now opens instantly and no longer reloads; links are fetched again only when you press Refresh.",
+        "versionCode": 433,
+        "versionName": "43.3",
+        "apk": "saniotv_tv_v43.3.apk",
+        "notes": "Links that really work: every link is tested before it plays, dead links are replaced by themselves, and the app learns which addons work best. The right movie: files that are really another film are refused, even when an addon puts your movie's name on them.",
         "force": false
     },
     "mobile": {
-        "versionCode": 432,
-        "versionName": "43.2",
-        "apk": "saniotv_mobile_v43.2.apk",
-        "notes": "Faster play: links load in the background as soon as you open a movie or series, so Play starts almost at once. The Source list now opens instantly and no longer reloads; links are fetched again only when you press Refresh.",
+        "versionCode": 433,
+        "versionName": "43.3",
+        "apk": "saniotv_mobile_v43.3.apk",
+        "notes": "Links that really work: every link is tested before it plays, dead links are replaced by themselves, and the app learns which addons work best. The right movie: files that are really another film are refused, even when an addon puts your movie's name on them.",
         "force": false
     }
 }
